@@ -1,0 +1,47 @@
+{
+    "muscles": {
+        "Chest": "Chest",
+        "Forearms": "Forearms",
+        "Lats": "Lats",
+        "Middle Back": "Middle Back",
+        "Lower Back": "Lower Back",
+        "Neck": "Neck",
+        "Quadriceps": "Quadriceps",
+        "Hamstrings": "Hamstrings",
+        "Calves": "Calves",
+        "Triceps": "Triceps",
+        "Traps": "Traps",
+        "Shoulders": "Shoulders",
+        "Abdominals": "Abdominals",
+        "Glutes": "Glutes",
+        "Biceps": "Biceps",
+        "Adductors": "Adductors",
+        "Abductors": "Abductors",
+        "Cardio": "Cardio",
+        "Other": "Other"
+    },
+
+    "equipment": {
+        "Bands": "Bands",
+        "Foam Roll": "Foam Roll",
+        "Barbell": "Barbell",
+        "Kettlebells": "Kettlebells",
+        "Body Only": "Body Only",
+        "Machine": "Machine",
+        "Cable": "Cable",
+        "Medicine Ball": "Medicine Ball",
+        "Dumbbell": "Dumbbell",
+        "EZ Curl Bar": "EZ Curl Bar",
+        "Exercise Ball": "Exercise Ball",
+        "Other": "Other"
+    },
+
+    "setType": {
+        "STANDARD": "Standard",
+        "DROP": "Drop",
+        "NEGATIVE": "Negative",
+        "REST_PAUSE": "Rest-Pause",
+        "DEAD_STOP": "Dead Stop",
+        "WARM_UP": "Warm Up"
+    }
+}
